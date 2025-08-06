@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>i_ang mn_fas fa-info-circle</name>
+   <tag></tag>
+   <elementGuidId>47078a93-edc8-42b6-ab92-4e64d7e0c0da</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='root']/div/div/div[2]/section/div/div/table/tbody/tr[2]/td[8]/div/a/button/i</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=row[name=&quot;673 ygx08428zgt320ld32hvcwm9 2122110380 2025-06-11 2025-06-25 Đang mượn    &quot;i] >> internal:role=button >> nth=1</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>i</value>
+      <webElementGuid>f1bae244-e26d-47da-945e-3a93939021b1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>fas fa-info-circle</value>
+      <webElementGuid>8b7b949e-8db4-4d42-ac5f-8f0e1e7d773a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;root&quot;)/div[1]/div[@class=&quot;wrapper&quot;]/div[@class=&quot;content-wrapper&quot;]/section[@class=&quot;content&quot;]/div[@class=&quot;container mt-4&quot;]/div[@class=&quot;card shadow-sm&quot;]/table[@class=&quot;table table-hover table-bordered&quot;]/tbody[1]/tr[@class=&quot;text-center align-middle&quot;]/td[8]/div[@class=&quot;d-flex justify-content-center&quot;]/a[1]/button[@class=&quot;btn btn-info btn-sm me-2&quot;]/i[@class=&quot;fas fa-info-circle&quot;]</value>
+      <webElementGuid>22aee1b5-8430-4f5e-b191-0176b30983fc</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='root']/div/div/div[2]/section/div/div/table/tbody/tr[2]/td[8]/div/a/button/i</value>
+      <webElementGuid>2569eb65-bcf3-4793-9b45-48676850a32a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//tr[2]/td[8]/div/a/button/i</value>
+      <webElementGuid>e9dc0749-2756-49cd-8cef-a5194a911194</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

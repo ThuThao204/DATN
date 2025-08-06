@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Root signature="{42D2222C-ACA2-405F-8E67-05D5C42EB839}" version="2">
+	<data key="{C64C1BC5-C05B-444E-84D6-5E299C372449}">
+		<item typeId="{87B03792-E854-4F5D-9F33-165F1F874209}" version="2" lineNo="6" kind="0" dateTime="45827.6142361111" objectName="Aliases.msedge.pageQuaNLyThViN.sectionQuNLNhXuTBN.button6" objectLeft="1713" objectTop="423" objectRight="1768" objectBottom="470" clickPointX="1752" clickPointY="454" imageFileName="tcvi52188253137080.png" storageFileName="" needUpdate="False" rectColor="255" />
+		<item typeId="{87B03792-E854-4F5D-9F33-165F1F874209}" version="2" lineNo="10" kind="0" dateTime="45827.6142592593" objectName="Aliases.msedge.pageQuaNLyThViN.sectionQuNLNhXuTBN.formTNNhXuTBN3.selectTrNgThI" objectLeft="359" objectTop="534" objectRight="1309" objectBottom="582" clickPointX="-1" clickPointY="-1" imageFileName="tcvi52188464037084.png" storageFileName="" needUpdate="False" rectColor="255" />
+		<item typeId="{87B03792-E854-4F5D-9F33-165F1F874209}" version="2" lineNo="11" kind="0" dateTime="45827.6142708333" objectName="Aliases.msedge.pageQuaNLyThViN.sectionQuNLNhXuTBN.formTNNhXuTBN3.buttonLU" objectLeft="1244" objectTop="602" objectRight="1309" objectBottom="653" clickPointX="1257" clickPointY="638" imageFileName="tcvi52188542137085.png" storageFileName="" needUpdate="False" rectColor="255" />
+		<item typeId="{87B03792-E854-4F5D-9F33-165F1F874209}" version="2" lineNo="12" kind="0" dateTime="45827.6142939815" objectName="Aliases.msedge.pageQuaNLyThViN23.Alert.buttonOk" objectLeft="1140" objectTop="185" objectRight="1220" objectBottom="225" clickPointX="1208" clickPointY="203" imageFileName="tcvi52188717137087.png" storageFileName="" needUpdate="False" rectColor="255" />
+	</data>
+</Root>

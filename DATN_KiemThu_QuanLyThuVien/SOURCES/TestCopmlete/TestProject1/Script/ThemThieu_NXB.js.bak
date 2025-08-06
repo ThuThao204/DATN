@@ -1,0 +1,25 @@
+﻿function Test1()
+{
+  Browsers.Item(btEdge).Navigate("http://localhost:3000/QuanLyNhaXuatBan/1");
+  let browser = Aliases.msedge;
+  browser.BrowserWindow.Maximize();
+  let link = browser.pageQuaNLyThViN.sectionQuNLNhXuTBN;
+  link.linkThMNhXuTBN.Click();
+  let page = browser.pageQuaNLyThViN2;
+  page.Wait();
+  let textbox = link.formTNNhXuTBN;
+  let textbox2 = textbox.textboxTNNhXuTBN;
+  textbox2.Click();
+  textbox2.Keys("![Left]![Left]");
+  textbox2.SetText("test2");
+  textbox2 = textbox.textboxACh;
+  textbox2.Click();
+  textbox.selectTrNgThI.ClickItem("Hiển thị");
+  let button = textbox.buttonThMNhXuTBN;
+  button.ClickButton();
+  textbox2.Click();
+  textbox2.SetText("123");
+  textbox2.Click();
+  button.ClickButton();
+  page.Alert.buttonOk.ClickButton();
+}

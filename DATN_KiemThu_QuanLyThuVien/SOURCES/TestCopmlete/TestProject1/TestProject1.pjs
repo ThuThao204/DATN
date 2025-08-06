@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Root signature="{24B6FA0B-0143-461A-9758-AEB9E9A9428B}" version="15.0" key="{66833478-AFD0-4567-9A27-C446F65605CC}">
+	<children>
+		<child name="TestProject1" key="{35399D69-1747-4DB8-AAF8-7F3112F42D85}" path="TestProject1.mds" />
+	</children>
+	<testItems key="{E6D8497F-31A0-4EA9-ADFD-8DB929D16461}">
+		<children>
+			<testItem key="{35399D69-1747-4DB8-AAF8-7F3112F42D85}" enabled="True" timeout="0" stopOnError="True" description="" />
+		</children>
+	</testItems>
+	<variables key="{0A035EF6-FAC6-4D3E-86EC-72994CE88F16}" />
+	<analysis key="{ED12C9F6-7A4D-46BF-8603-1E70BB8A182C}" />
+	<scc key="{00000000-0000-0000-0000-000000000000}" name="">
+		<data />
+	</scc>
+</Root>

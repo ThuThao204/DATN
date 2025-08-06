@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>label_Khoa Hc X Hi</name>
+   <tag></tag>
+   <elementGuidId>fafd7489-6759-4874-9cde-662b366d46de</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='root']/div/div/div[2]/section/div/form/div[4]/div/div[3]/label</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:text=&quot;Khoa Học Xã Hội&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>label</value>
+      <webElementGuid>cf7e5865-8717-4df1-b72f-8e9497c1ce10</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>btn btn-outline-warning</value>
+      <webElementGuid>a433da9f-aa8a-49f4-9399-7a4d30de168c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>for</name>
+      <type>Main</type>
+      <value>publisher-rdtvh08jwvo7hlq5ur76qboc</value>
+      <webElementGuid>10135f5d-f651-43ac-8e31-eb9b563fabca</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Khoa Học Xã Hội</value>
+      <webElementGuid>4aff2561-b61d-4ecd-b6a1-7ccbb5f55de5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;root&quot;)/div[1]/div[@class=&quot;wrapper&quot;]/div[@class=&quot;content-wrapper&quot;]/section[@class=&quot;content&quot;]/div[1]/form[@class=&quot;styled-form&quot;]/div[@class=&quot;form-group&quot;]/div[@class=&quot;btn-group-toggle d-flex flex-wrap&quot;]/div[@class=&quot;form-check form-check-inline me-3 mb-2&quot;]/label[@class=&quot;btn btn-outline-warning&quot;]</value>
+      <webElementGuid>7964f5f8-43e2-43b3-b2ae-69dbdd7ca300</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='root']/div/div/div[2]/section/div/form/div[4]/div/div[3]/label</value>
+      <webElementGuid>7cbcc376-fd7d-4daa-8f28-07f846df1a5b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Hội nhà văn'])[1]/following::label[1]</value>
+      <webElementGuid>73d22d8b-5879-4c83-8512-18892fc05566</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Signet Classics'])[1]/following::label[2]</value>
+      <webElementGuid>02a77be9-9096-49e0-8ecc-35952a5d7901</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Thanh Niên'])[1]/preceding::label[1]</value>
+      <webElementGuid>ffffc3c1-ec49-48a0-ad63-bc5f39a04d07</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Trẻ'])[1]/preceding::label[2]</value>
+      <webElementGuid>ccfe2738-a130-4c2d-845b-fa8edf4602ea</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Khoa Học Xã Hội']/parent::*</value>
+      <webElementGuid>f031d8be-929e-4abf-9d2d-03d159e2aec2</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[4]/div/div[3]/label</value>
+      <webElementGuid>6f434938-4fae-45a0-92d5-20c19342d511</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//label[(text() = 'Khoa Học Xã Hội' or . = 'Khoa Học Xã Hội')]</value>
+      <webElementGuid>11bb0be0-8b9f-405d-bfcf-932443ca9125</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

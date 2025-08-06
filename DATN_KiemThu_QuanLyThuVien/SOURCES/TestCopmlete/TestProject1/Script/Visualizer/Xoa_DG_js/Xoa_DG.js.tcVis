@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Root signature="{42D2222C-ACA2-405F-8E67-05D5C42EB839}" version="2">
+	<data key="{AF698E81-6D1D-4793-A81B-A7425433317E}">
+		<item typeId="{87B03792-E854-4F5D-9F33-165F1F874209}" version="2" lineNo="6" kind="0" dateTime="45819.9039467593" objectName="Aliases.msedge.pageQuaNLyThViN4.sectionQuNLCGi.buttonXA" objectLeft="1738" objectTop="680" objectRight="1772" objectBottom="715" clickPointX="1752" clickPointY="692" imageFileName="tcvi27842281171080.png" storageFileName="" needUpdate="False" rectColor="255" />
+		<item typeId="{87B03792-E854-4F5D-9F33-165F1F874209}" version="2" lineNo="7" kind="0" dateTime="45819.9039699074" objectName="Aliases.msedge.pageQuaNLyThViN4.Confirm.buttonOk" objectLeft="1040" objectTop="185" objectRight="1125" objectBottom="225" clickPointX="1090" clickPointY="196" imageFileName="tcvi27844234171082.png" storageFileName="" needUpdate="False" rectColor="255" />
+		<item typeId="{87B03792-E854-4F5D-9F33-165F1F874209}" version="2" lineNo="8" kind="0" dateTime="45819.9039814815" objectName="Aliases.msedge.wndChrome_WidgetWin_1.Chrome_RenderWidgetHostHWND" objectLeft="5" objectTop="92" objectRight="1915" objectBottom="1015" clickPointX="1169" clickPointY="213" imageFileName="tcvi27845562171084.png" storageFileName="" needUpdate="False" rectColor="255" />
+	</data>
+</Root>

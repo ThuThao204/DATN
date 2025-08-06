@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>label_Herman Melville</name>
+   <tag></tag>
+   <elementGuidId>8842c940-46a1-4437-9431-42ea563ade85</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='root']/div/div/div[2]/section/div/form/div[2]/div/div[2]/label</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:text=&quot;Herman Melville&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>label</value>
+      <webElementGuid>ebe728f8-966d-4500-b053-841e7c625d39</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>btn btn-outline-primary</value>
+      <webElementGuid>fcd2a88e-5be3-4b9e-9969-4967380a3be4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>for</name>
+      <type>Main</type>
+      <value>author-dp4n8p6d0jzpn8vceftb8ary</value>
+      <webElementGuid>775aadfd-c6b2-4f78-9dd0-29722e253afb</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Herman Melville</value>
+      <webElementGuid>4584f11b-c046-43a8-b6c0-7eeb63de8f0a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;root&quot;)/div[1]/div[@class=&quot;wrapper&quot;]/div[@class=&quot;content-wrapper&quot;]/section[@class=&quot;content&quot;]/div[1]/form[@class=&quot;styled-form&quot;]/div[@class=&quot;form-group&quot;]/div[@class=&quot;btn-group-toggle d-flex flex-wrap&quot;]/div[@class=&quot;form-check form-check-inline me-3 mb-2&quot;]/label[@class=&quot;btn btn-outline-primary&quot;]</value>
+      <webElementGuid>804f1b56-3886-4881-9c80-8783b142b09b</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='root']/div/div/div[2]/section/div/form/div[2]/div/div[2]/label</value>
+      <webElementGuid>b3a6ae45-eae0-4b9a-a8ad-1007599b2d10</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Charles Dickens'])[1]/following::label[1]</value>
+      <webElementGuid>21ef5aa7-345a-4f81-9119-28027988f215</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Tên tác giả'])[1]/following::label[2]</value>
+      <webElementGuid>63e69e02-f2ea-4cd9-acf7-5173d24c12cb</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Ernest Hemingway'])[1]/preceding::label[1]</value>
+      <webElementGuid>87212caa-8700-4b3c-9d12-f8ac352423cf</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='J.R.R.TOLKIEN'])[1]/preceding::label[2]</value>
+      <webElementGuid>d0203985-e6cc-4c72-92e3-224a30e70c01</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Herman Melville']/parent::*</value>
+      <webElementGuid>11221917-3385-4914-9651-d4640b905f38</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div/div[2]/label</value>
+      <webElementGuid>edd92d5e-d3a4-4b57-bb62-f4b5adf8b42c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//label[(text() = 'Herman Melville' or . = 'Herman Melville')]</value>
+      <webElementGuid>c0349ba4-3abc-4d1a-9fae-b3136b29467e</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

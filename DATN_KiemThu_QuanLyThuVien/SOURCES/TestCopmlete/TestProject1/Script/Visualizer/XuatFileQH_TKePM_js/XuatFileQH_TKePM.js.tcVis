@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Root signature="{42D2222C-ACA2-405F-8E67-05D5C42EB839}" version="2">
+	<data key="{D483EB67-B402-4579-92F4-16D53D1BFD0B}">
+		<item typeId="{87B03792-E854-4F5D-9F33-165F1F874209}" version="2" lineNo="7" kind="0" dateTime="45819.9400694444" objectName="Aliases.msedge.wndChrome_WidgetWin_1.Chrome_RenderWidgetHostHWND" objectLeft="1" objectTop="1" objectRight="245" objectBottom="420" clickPointX="200" clickPointY="47" imageFileName="tcvi3096328169523.png" storageFileName="" needUpdate="False" rectColor="255" />
+		<item typeId="{87B03792-E854-4F5D-9F33-165F1F874209}" version="2" lineNo="9" kind="0" dateTime="45819.9400925926" objectName="Aliases.msedge.pageQuaNLyThViN12.sectionBOCOThNgK.selectNThNg2" objectLeft="0" objectTop="1" objectRight="243" objectBottom="420" clickPointX="76" clickPointY="401" imageFileName="tcvi3096484369527.png" storageFileName="" needUpdate="False" rectColor="255" />
+		<item typeId="{87B03792-E854-4F5D-9F33-165F1F874209}" version="2" lineNo="10" kind="0" dateTime="45819.9401273148" objectName="Aliases.msedge.pageQuaNLyThViN12.sectionBOCOThNgK.selectNM2" objectLeft="1" objectTop="1" objectRight="244" objectBottom="619" clickPointX="37" clickPointY="471" imageFileName="tcvi30968156695211.png" storageFileName="" needUpdate="False" rectColor="255" />
+		<item typeId="{87B03792-E854-4F5D-9F33-165F1F874209}" version="2" lineNo="11" kind="0" dateTime="45819.940150463" objectName="Aliases.msedge.pageQuaNLyThViN15.sectionQuayLI.selectNM2" objectLeft="0" objectTop="1" objectRight="244" objectBottom="100" clickPointX="78" clickPointY="89" imageFileName="tcvi30970312695215.png" storageFileName="" needUpdate="False" rectColor="255" />
+	</data>
+</Root>

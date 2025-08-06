@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Root signature="{9252F941-DB23-4FCA-AA50-858B33BB4A19}" version="11.40">
+	<children>
+		<child name="Them_NXB" key="{443DA474-D8E8-4A1B-BC29-20D08E6DEC85}" path="Them_NXB.js" />
+		<child name="Sua_NXB" key="{C64C1BC5-C05B-444E-84D6-5E299C372449}" path="Sua_NXB.js" />
+		<child name="Xoa_NXB" key="{F8B6899E-8E13-46A8-9978-9089AAC15B37}" path="Xoa_NXB.js" />
+		<child name="XemCT_NXB" key="{81179866-06F3-4A27-A68E-F367F0E36EC8}" path="XemCT_NXB.js" />
+		<child name="XuatFile_NXB" key="{A4134771-28D7-4DF9-8D05-C57E7FF5D21A}" path="XuatFile_NXB.js" />
+		<child name="Them_DG" key="{C1FF4030-5D4F-4016-AE7A-7F79E630615B}" path="Them_DG.js" />
+		<child name="Sua_DG" key="{FC13124D-E8A7-48E3-8986-E1D61CA3D99D}" path="Sua_DG.js" />
+		<child name="Xoa_DG" key="{AF698E81-6D1D-4793-A81B-A7425433317E}" path="Xoa_DG.js" />
+		<child name="Them_TLoai" key="{1C697E3F-7373-4506-AE76-55254BE6C040}" path="Them_TLoai.js" />
+		<child name="Sua_TLoai" key="{DEEF7F37-4746-4D73-8AEF-3217ECF7E768}" path="Sua_TLoai.js" />
+		<child name="Xoa_TLoai" key="{2DDE4837-37A6-4CA1-B3AA-02F307E8BDE3}" path="Xoa_TLoai.js" />
+		<child name="ThemFile_Tloai" key="{97C9882B-35CA-49BA-90B3-D03CDE6CF883}" path="ThemFile_Tloai.js" />
+		<child name="XuatFile_TLoai" key="{24EB2696-22EC-489B-A35A-941B85DEFAE5}" path="XuatFile_TLoai.js" />
+		<child name="XemCT_TLoai" key="{14B59E6C-BBF7-4612-97B9-460AD6AEB286}" path="XemCT_TLoai.js" />
+		<child name="Them_TG" key="{FDCCA252-2BBF-4787-B084-F17C63ACF377}" path="Them_TG.js" />
+		<child name="Sua_TG" key="{CB34D746-FAA1-4C82-86FA-E9DF3C57BD81}" path="Sua_TG.js" />
+		<child name="Xoa_TG" key="{247462A1-E47D-4A4A-B7A1-397E03A7A72E}" path="Xoa_TG.js" />
+		<child name="ThemFile_TG" key="{A18E33F1-CF27-414A-89E9-6E6C64D17185}" path="ThemFile_TG.js" />
+		<child name="XuatFile_TG" key="{A74E0280-4E83-47DF-B480-BCBB7F9690DD}" path="XuatFile_TG.js" />
+		<child name="XemCT_TG" key="{476CC5E4-AF84-4705-B0F8-3A506FFD8227}" path="XemCT_TG.js" />
+		<child name="XemSach_TKeSach" key="{875DDCA2-EF3F-4001-9C2E-C5563A19691C}" path="XemSach_TKeSach.js" />
+		<child name="XuatFileSach_TKeSach" key="{69E3E90C-8D40-4B9A-A2D9-88C3F6D36ED7}" path="XuatFileSach_TKeSach.js" />
+		<child name="XuatFileSVKLQ_TKeSV" key="{232D8BA5-03D1-430B-896E-69AF26B2FC24}" path="XuatFileSVKLQ_TKeSV.js" />
+		<child name="XuatFileSVLQ_TKeSV" key="{65215F64-8442-4C55-96B5-EBDA36D56C6C}" path="XuatFileSVLQ_TKeSV.js" />
+		<child name="XuatFileDT_TKePM" key="{15DCFC03-94F3-4FB3-AA2F-DB71C32F8E52}" path="XuatFileDT_TKePM.js" />
+		<child name="XuatFileDM_TKePM" key="{C6A2A68D-D647-4AC8-9230-D07E13F3F55C}" path="XuatFileDM_TKePM.js" />
+		<child name="XuatFileQH_TKePM" key="{D483EB67-B402-4579-92F4-16D53D1BFD0B}" path="XuatFileQH_TKePM.js" />
+		<child name="DangXuat" key="{A829A4B7-C81E-49D7-B8A0-03238D1AD001}" path="DangXuat.js" />
+		<child name="CapNhat_TK" key="{552EC705-1CB6-4C08-8B28-08C8D44BA76A}" path="CapNhat_TK.js" />
+		<child name="Them_Sach" key="{7C715F46-119A-46CE-B22A-345B4FF83884}" path="Them_Sach.js" />
+		<child name="SuaThieu_NXB" key="{B7279786-08AE-4F11-AEC4-8C5F8EB84E69}" path="SuaThieu_NXB.js" />
+		<child name="ThemTrung_NXB" key="{475D55DC-3D08-4F05-83C2-FC7E48C49427}" path="ThemTrung_NXB.js" />
+		<child name="ThemKTTT_NXB" key="{4D92CDA2-9841-4DBC-9F39-0381313FAE0D}" path="ThemKTTT_NXB.js" />
+		<child name="TKiem_NXB" key="{D5C957D0-D851-420A-B38D-A64F553AFB32}" path="TKiem_NXB.js" />
+		<child name="TKiemIt_NXB" key="{B4DDCA25-911C-4942-A716-978923838DD3}" path="TKiemIt_NXB.js" />
+		<child name="TKiem_DG" key="{14D2069A-A67F-4673-8CE0-C7F927F921D2}" path="TKiem_DG.js" />
+		<child name="ThemTrung_Sach" key="{A804869B-2576-4140-A494-629CA784C788}" path="ThemTrung_Sach.js" />
+		<child name="ThemTrung_TG" key="{537D4A31-1CED-4BC5-B161-23A6D4E1C746}" path="ThemTrung_TG.js" />
+		<child name="ThemTrung_TLoai" key="{422138C9-F7B4-4985-9FEA-54D072BCF823}" path="ThemTrung_TLoai.js" />
+		<child name="ThemThieu_Sach" key="{2FF6BB0F-6D7F-4B82-9ED4-CF40D4A746AA}" path="ThemThieu_Sach.js" />
+		<child name="SuaThieu_Sach" key="{9FF83CFD-EF45-49C6-9ADD-2AF48D1BFA42}" path="SuaThieu_Sach.js" />
+		<child name="Xoa_Sach" key="{E6573A35-D9DA-44EB-930D-4AAE06E99F09}" path="Xoa_Sach.js" />
+		<child name="TKiem_Sach" key="{1DA78E4A-93CB-43D0-8533-F3E0793228CA}" path="TKiem_Sach.js" />
+		<child name="TKiem_TG" key="{3CE9C3F0-E294-4217-823D-ADB1B13E08FD}" path="TKiem_TG.js" />
+		<child name="TKiem_TLoai" key="{DD0B7C0F-880B-4C5A-85C1-E0AE57A7262A}" path="TKiem_TLoai.js" />
+		<child name="DangNhap" key="{94FA18A2-013F-4F3E-98F0-DF4794CF241D}" path="DangNhap.js" />
+	</children>
+</Root>

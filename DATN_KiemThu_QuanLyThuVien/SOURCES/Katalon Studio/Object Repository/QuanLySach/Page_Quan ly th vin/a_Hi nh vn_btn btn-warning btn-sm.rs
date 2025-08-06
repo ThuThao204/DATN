@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_Hi nh vn_btn btn-warning btn-sm</name>
+   <tag></tag>
+   <elementGuidId>cfa39ca5-04a8-4bdb-b643-47e04f490e4b</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#438 > td.text-center > div.d-flex.justify-content-center.align-items-center.gap-2 > a.btn.btn-warning.btn-sm</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//tr[@id='438']/td[9]/div/a</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=row[name=&quot;438 sách thêm mới Charles Dickens Văn học thiếu nhi Hội nhà văn 600 300    &quot;i] >> internal:role=link</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>3c7ba09c-ba25-4f08-94d7-7b1e45cd9535</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>btn btn-warning btn-sm</value>
+      <webElementGuid>f7fcf683-6438-4f42-8bb0-3362ea35df7f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>/QuanLyKhoSach/Sua/xgtaj5dirjnwggv5i71s3xgr</value>
+      <webElementGuid>37f81aeb-e799-4861-9d31-da4b273edf62</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-discover</name>
+      <type>Main</type>
+      <value>true</value>
+      <webElementGuid>15f1acd4-3c7c-4b36-bb5c-e2283ee1aa85</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;438&quot;)/td[@class=&quot;text-center&quot;]/div[@class=&quot;d-flex justify-content-center align-items-center gap-2&quot;]/a[@class=&quot;btn btn-warning btn-sm&quot;]</value>
+      <webElementGuid>7484ad9b-56fb-49e2-aa5f-082780a6b346</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//tr[@id='438']/td[9]/div/a</value>
+      <webElementGuid>d849997a-68cc-49b9-88bf-19080eaf407d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Hội nhà văn'])[1]/following::a[1]</value>
+      <webElementGuid>367826ff-b5fe-4237-9b6a-5bc2daa1a451</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Văn học thiếu nhi'])[1]/following::a[1]</value>
+      <webElementGuid>a97a67e4-9e43-45f0-bdc4-0d9738496a6b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='sachs 1342'])[1]/preceding::a[1]</value>
+      <webElementGuid>f9c84b91-ba40-4b0e-a14c-0175955afbd9</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Charles Dickens, Herman Melville'])[1]/preceding::a[1]</value>
+      <webElementGuid>746c8afd-89f9-44b0-8e34-52ccc569148c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:href</name>
+      <type>Main</type>
+      <value>//a[contains(@href, '/QuanLyKhoSach/Sua/xgtaj5dirjnwggv5i71s3xgr')]</value>
+      <webElementGuid>9cf64cc0-bc4b-4e06-88c5-faec3ca1c077</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//tr[2]/td[9]/div/a</value>
+      <webElementGuid>12196d23-d623-43ed-9530-74d1ccf9e615</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = '/QuanLyKhoSach/Sua/xgtaj5dirjnwggv5i71s3xgr']</value>
+      <webElementGuid>347cd587-3ceb-4cd8-a1b4-446b47eab360</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

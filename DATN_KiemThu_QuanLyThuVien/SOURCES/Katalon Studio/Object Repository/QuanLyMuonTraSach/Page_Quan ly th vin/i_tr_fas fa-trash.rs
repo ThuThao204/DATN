@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>i_tr_fas fa-trash</name>
+   <tag></tag>
+   <elementGuidId>80a5be88-bf68-4148-a046-59179d929251</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>i.fas.fa-trash</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='root']/div/div/div[2]/section/div/div/table/tbody/tr/td[8]/div/button[2]/i</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=row[name=&quot;678 gkw4uh9mws2c2hvvcgdiwo15 2122110379 2025-06-11 2025-06-27 Đã trả    &quot;i] >> internal:role=button >> nth=2</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>i</value>
+      <webElementGuid>b65f59f5-2826-4e49-a6da-314b6c819067</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>fas fa-trash</value>
+      <webElementGuid>e458289e-3130-431e-a150-c337c783739c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;root&quot;)/div[1]/div[@class=&quot;wrapper&quot;]/div[@class=&quot;content-wrapper&quot;]/section[@class=&quot;content&quot;]/div[@class=&quot;container mt-4&quot;]/div[@class=&quot;card shadow-sm&quot;]/table[@class=&quot;table table-hover table-bordered&quot;]/tbody[1]/tr[@class=&quot;text-center align-middle&quot;]/td[8]/div[@class=&quot;d-flex justify-content-center&quot;]/button[@class=&quot;btn btn-danger btn-sm&quot;]/i[@class=&quot;fas fa-trash&quot;]</value>
+      <webElementGuid>f8f57a2c-119e-4727-9ac3-e591de300c60</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='root']/div/div/div[2]/section/div/div/table/tbody/tr/td[8]/div/button[2]/i</value>
+      <webElementGuid>98d1e412-3007-46e4-b0d3-6cdcbe54778d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//button[2]/i</value>
+      <webElementGuid>d814b557-020c-435d-b5e0-017e913485bd</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>i_Khoa Hc X Hi_fas fa-solid fa-plus</name>
+   <tag></tag>
+   <elementGuidId>1aeb5247-f69d-4b69-8303-125c68f2526a</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>i.fas.fa-solid.fa-plus</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//tr[@id='440']/td[9]/div/button[3]/i</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>[id=&quot;\34 40&quot;] >> internal:role=button[name=&quot;&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>i</value>
+      <webElementGuid>0bd09d5b-7cbf-4c60-81bb-301668dbd8b1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>fas fa-solid fa-plus</value>
+      <webElementGuid>0d5c083b-1003-4725-ad41-7c1b7a5a839d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;440&quot;)/td[@class=&quot;text-center&quot;]/div[@class=&quot;d-flex justify-content-center align-items-center gap-2&quot;]/button[@class=&quot;btn btn-primary btn-sm shadow-0 me-1&quot;]/i[@class=&quot;fas fa-solid fa-plus&quot;]</value>
+      <webElementGuid>39897560-9268-4f3a-a8c4-d092b7975b9a</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//tr[@id='440']/td[9]/div/button[3]/i</value>
+      <webElementGuid>6756b631-bdfc-479a-b9b4-ffca8a8e0802</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//button[3]/i</value>
+      <webElementGuid>f9e8609c-f1af-4b8e-9030-aa1e8c291f23</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

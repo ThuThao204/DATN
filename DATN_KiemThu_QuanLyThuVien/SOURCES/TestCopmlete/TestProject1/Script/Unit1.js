@@ -1,0 +1,42 @@
+﻿function Test1()
+{
+  Browsers.Item(btEdge).Navigate("http://localhost:3000/QuanLyKhoSach/1");
+  let browser = Aliases.browser;
+  browser.BrowserWindow.Maximize();
+  let link = browser.pageQuaNLyThViN2.sectionXuTFileExcel;
+  link.linkThMSCh.Click();
+  let page = browser.pageQuaNLyThViN3;
+  page.Wait();
+  let textbox = link.formTNSCh;
+  let textbox2 = textbox.textboxTNSCh;
+  textbox2.Click();
+  textbox2.SetText("tyu");
+  textbox.textbox.Click();
+  textbox.panelHermanMelville.Click();
+  textbox.checkboxHermanMelville.ClickChecked(true);
+  textbox.checkboxNgNgN.ClickChecked(true);
+  textbox.textbox3.Click();
+  textbox.checkboxKhoaHCXHI.ClickChecked(true);
+  let numberInput = textbox.numberinputNGiSCh;
+  numberInput.Click();
+  numberInput.SetText("12");
+  numberInput = textbox.numberinputSLNgSCh;
+  numberInput.Click();
+  numberInput.SetText("23");
+  let textarea = textbox.textareaDescription;
+  textarea.Click();
+  textarea.Keys("hiuhiu");
+  textbox.selectTrNgThI.ClickItem("Hiển thị");
+  textbox.fileImage.Click();
+  let dlgOpen = Aliases.msedge.dlgOpen;
+  let UIItemsView = dlgOpen.DUIViewWndClassName.Explorer_Pane.CtrlNotifySink.ShellView.Items_View;
+  let UIGroupItem = UIItemsView.Earlier_this_week;
+  UIGroupItem.Nha_Xuat_Ban_xlsx.Name.MouseWheel(-1);
+  UIGroupItem.KLTN_KTPM_1_2_docx.Name.MouseWheel(-1);
+  UIGroupItem = UIItemsView.Earlier_this_year;
+  UIGroupItem.KatalonSetup_1_exe.Name.MouseWheel(-1);
+  UIGroupItem.user_png.Click(133, 3);
+  dlgOpen.btnOpen.ClickButton();
+  textbox.buttonThMSCh.ClickButton();
+  page.Alert.buttonOk.ClickButton();
+}

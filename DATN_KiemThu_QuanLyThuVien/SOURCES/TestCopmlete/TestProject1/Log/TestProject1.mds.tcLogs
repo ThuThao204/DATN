@@ -1,0 +1,937 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE Nodes [
+
+<!ENTITY % NameValue "CDATA">
+<!ENTITY % PropType "(I|S|D|L|H|B)">
+<!ENTITY % VersionValue "CDATA">
+
+<!ELEMENT Prp (#PCDATA)>
+<!ELEMENT Node (Node|Prp)*>
+<!ELEMENT Nodes (Node)+>
+
+<!ATTLIST Nodes version CDATA "1">
+
+<!ATTLIST Node name CDATA #REQUIRED>
+
+<!ATTLIST Prp name CDATA #REQUIRED>
+<!ATTLIST Prp type CDATA #REQUIRED>
+<!ATTLIST Prp value CDATA #REQUIRED>
+]>
+<Nodes version="1">
+	<Node name="root">
+		<Node name="folders"/>
+		<Node name="logs">
+			<Node name="log idx=0000">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45820.1686842245"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{F35A545E-BD25-4C63-A9FB-E495D65B1E0A}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [Sua_NXB\Test1]"/>
+				<Prp name="relpath" type="S" value="6_12_2025_4_02 AM_54_317\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0001">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45820.1718726852"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{F72A8CA2-0D4A-4700-94D8-CDFC19FC6652}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [Xoa_NXB\Test1]"/>
+				<Prp name="relpath" type="S" value="6_12_2025_4_07 AM_29_800\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0002">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45820.1734170023"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{A2266AD9-9E88-4BBA-A9A6-70FDFDF0CAA2}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [XemCT_NXB\Test1]"/>
+				<Prp name="relpath" type="S" value="6_12_2025_4_09 AM_43_229\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0003">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45820.1745784143"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{08F2D27A-C9B7-4BE5-AF77-3F02CC6D1447}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [TimKiem_NXB\Test1]"/>
+				<Prp name="relpath" type="S" value="6_12_2025_4_11 AM_23_575\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0004">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45820.1773981366"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{BB5772C1-909C-4E23-885E-1A8797DD58B2}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [ThemFile_NXB\Test1]"/>
+				<Prp name="relpath" type="S" value="6_12_2025_4_15 AM_27_199\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0005">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45820.1779292708"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{CFEFC101-6C67-40E3-9C92-AA92DCDF1D5E}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [XuatFile_NXB\Test1]"/>
+				<Prp name="relpath" type="S" value="6_12_2025_4_16 AM_13_89\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0006">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45820.1905017593"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{61B7FFE6-72B9-46A7-9154-FB957EF914AF}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [Them_NXB\Test1]"/>
+				<Prp name="relpath" type="S" value="6_12_2025_4_34 AM_19_352\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0007">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45820.1941800116"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{4BE492AA-EB05-4CFE-BE2A-85B9163843EA}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [Them_DG\Test1]"/>
+				<Prp name="relpath" type="S" value="6_12_2025_4_39 AM_37_153\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0008">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45820.2013870833"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{1BD5A896-1FE8-467F-AEF6-5B8B8F96B7B9}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [Xoa_DG\Test1]"/>
+				<Prp name="relpath" type="S" value="6_12_2025_4_49 AM_59_846\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0009">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45820.2027293981"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{F5D6A44D-484A-4E65-833E-DEADB585C12B}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [Them_TLoai\Test1]"/>
+				<Prp name="relpath" type="S" value="6_12_2025_4_51 AM_55_820\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0010">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45820.2035340741"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{A5EB5BA4-C70B-4D72-BF90-A9F62E344DAE}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [Sua_TLoai\Test1]"/>
+				<Prp name="relpath" type="S" value="6_12_2025_4_53 AM_05_344\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0011">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45820.2041659028"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{FB689970-CAF7-4C51-9E00-20D373019524}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [Xoa_TLoai\Test1]"/>
+				<Prp name="relpath" type="S" value="6_12_2025_4_53 AM_59_934\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0012">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45820.2049643056"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{6F0F8D20-2DF0-4743-877B-F7099A8CBD12}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [ThemFile_Tloai\Test1]"/>
+				<Prp name="relpath" type="S" value="6_12_2025_4_55 AM_08_916\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0013">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45820.2057880208"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{96B35FC7-CBF8-4630-91FC-58AC44FF69D9}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [XuatFile_TLoai\Test1]"/>
+				<Prp name="relpath" type="S" value="6_12_2025_4_56 AM_20_85\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0014">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45820.2064798264"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{05C833D1-9643-4F86-A42E-2ACEA31A07AC}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [XemCT_TLoai\Test1]"/>
+				<Prp name="relpath" type="S" value="6_12_2025_4_57 AM_19_857\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0015">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45820.2096880903"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{3D1DEF94-9398-483A-9782-3E3765D8719A}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [Them_TG\Test1]"/>
+				<Prp name="relpath" type="S" value="6_12_2025_5_01 AM_57_51\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0016">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45820.2106667824"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{534158F4-CE17-49A6-B835-73BBBFAF5496}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [Sua_TG\Test1]"/>
+				<Prp name="relpath" type="S" value="6_12_2025_5_03 AM_21_610\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0017">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45820.2113305208"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{B23C8D36-F6A4-41C6-BD05-0F053FCAAF04}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [Xoa_TG\Test1]"/>
+				<Prp name="relpath" type="S" value="6_12_2025_5_04 AM_18_957\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0018">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45820.2118091435"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{E278BA4B-6996-463B-ABBC-3A193242E37E}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [ThemFile_TG\Test1]"/>
+				<Prp name="relpath" type="S" value="6_12_2025_5_05 AM_00_310\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0019">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45820.2123630671"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{A5D8FA98-1A69-416C-94D8-F6EEDCDA4B8A}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [XuatFile_TG\Test1]"/>
+				<Prp name="relpath" type="S" value="6_12_2025_5_05 AM_48_169\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0020">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45820.2128130671"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{D7451830-6566-4B35-8309-4FE9D87AA6C0}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [XemCT_TG\Test1]"/>
+				<Prp name="relpath" type="S" value="6_12_2025_5_06 AM_27_49\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0021">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45820.214965544"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{ECAFACB9-8E0B-414F-886A-43F7C7466D32}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [XemSach_TKeSach\Test1]"/>
+				<Prp name="relpath" type="S" value="6_12_2025_5_09 AM_33_23\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0022">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45820.216024919"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{00A3CD83-EBF6-4312-80C5-900E651FD377}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [XuatFileSach_TKeSach\Test1]"/>
+				<Prp name="relpath" type="S" value="6_12_2025_5_11 AM_04_553\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0023">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45820.2177754861"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{229DC188-C996-4F62-8604-9B91A69AE0A8}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [XuatFileSVKLQ_TKeSV\Test1]"/>
+				<Prp name="relpath" type="S" value="6_12_2025_5_13 AM_35_802\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0024">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45820.2190045602"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{24C7B605-22C8-4A2C-BD04-BB5987F9FB7A}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [XuatFileSVLQ_TKeSV\Test1]"/>
+				<Prp name="relpath" type="S" value="6_12_2025_5_15 AM_21_994\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0025">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45820.2300821644"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{38A3F8F5-EA70-4F1B-8893-5B3B57E3178C}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [XuatFileDT_TKePM\Test1]"/>
+				<Prp name="relpath" type="S" value="6_12_2025_5_31 AM_19_99\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0026">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45820.2313652083"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{78ED575E-F311-44EE-BA1C-DB2CEDFF9C46}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [XuatFileDM_TKePM\Test1]"/>
+				<Prp name="relpath" type="S" value="6_12_2025_5_33 AM_09_954\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0027">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45820.2320340625"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{E7AECF44-4254-4916-8B23-55083C3E2F17}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [XuatFileQH_TKePM\Test1]"/>
+				<Prp name="relpath" type="S" value="6_12_2025_5_34 AM_07_743\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0028">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45820.350119375"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{53FD5468-D105-4A7A-B874-8254BD2DCE9A}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [DangXuat\Test1]"/>
+				<Prp name="relpath" type="S" value="6_12_2025_8_24 AM_10_314\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0029">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45820.3509696644"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{85416B07-EEA1-4024-9767-4A4D838F3E98}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [DangXuat\Test1]"/>
+				<Prp name="relpath" type="S" value="6_12_2025_8_25 AM_23_779\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0030">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45820.3526228935"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{F80B3951-286A-4202-A37B-BCF52EB9678D}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [CapNhat_TK\Test1]"/>
+				<Prp name="relpath" type="S" value="6_12_2025_8_27 AM_46_618\Description.tcLog"/>
+				<Prp name="status" type="I" value="2"/>
+			</Node>
+			<Node name="log idx=0031">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45820.3529424306"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{3A26D7F0-C34D-40E8-BCDA-06F5C87043D4}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [CapNhat_TK\Test1]"/>
+				<Prp name="relpath" type="S" value="6_12_2025_8_28 AM_14_226\Description.tcLog"/>
+				<Prp name="status" type="I" value="2"/>
+			</Node>
+			<Node name="log idx=0032">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45827.5143678819"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{6C990FB0-EADF-469B-8C1C-4B8584D993AD}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [Them_Sach\Test1]"/>
+				<Prp name="relpath" type="S" value="6_19_2025_12_20 PM_41_385\Description.tcLog"/>
+				<Prp name="status" type="I" value="2"/>
+			</Node>
+			<Node name="log idx=0033">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45827.8734703704"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{A8101368-6F80-4006-890A-3B1A63D5FBDD}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [ThemFileThieu_TG\Test1]"/>
+				<Prp name="relpath" type="S" value="6_19_2025_8_57 PM_47_840\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0034">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45827.874823831"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{C147A087-9329-446D-A443-89D77A41E5C4}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [Xoa_TLoai\Test1]"/>
+				<Prp name="relpath" type="S" value="6_19_2025_8_59 PM_44_779\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0035">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45827.8774741319"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{AAB6C57A-B2A1-4411-8F5C-5B84ADB941B2}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [ThemThieu_NXB\Test2]"/>
+				<Prp name="relpath" type="S" value="6_19_2025_9_03 PM_33_765\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0036">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45827.8800206597"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{201571BC-962B-41A2-916B-24BDE4843B78}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [Sua_NXB\Test1]"/>
+				<Prp name="relpath" type="S" value="6_19_2025_9_07 PM_13_785\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0037">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45827.8826611458"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{85BF9A4E-C843-4712-9DAC-64296150E2AB}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [SuaThieu_NXB\Test1]"/>
+				<Prp name="relpath" type="S" value="6_19_2025_9_11 PM_01_923\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0038">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45827.8855775463"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{F43E4020-7996-45A6-A7B0-9291564661CA}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [ThemTrung_NXB\Test1]"/>
+				<Prp name="relpath" type="S" value="6_19_2025_9_15 PM_13_900\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0039">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45827.8865497222"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{EEA204AA-C496-4441-A5E7-F009615D6A2F}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [ThemFile_NXB\Test1]"/>
+				<Prp name="relpath" type="S" value="6_19_2025_9_16 PM_37_896\Description.tcLog"/>
+				<Prp name="status" type="I" value="2"/>
+			</Node>
+			<Node name="log idx=0040">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45827.8922576968"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{7D7B57D8-19FF-4E2A-9449-3366E7F8A292}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [ThemKTTT_NXB\Test1]"/>
+				<Prp name="relpath" type="S" value="6_19_2025_9_24 PM_51_65\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0041">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45827.8953522222"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{10A8EE2D-CFB4-4846-AA85-E8508F2D130E}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [TKiem_NXB\Test1]"/>
+				<Prp name="relpath" type="S" value="6_19_2025_9_29 PM_18_432\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0042">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45827.8962199306"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{5D458CDA-7173-4CAC-B5C0-612ADBF386E0}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [TKiemIt_NXB\Test1]"/>
+				<Prp name="relpath" type="S" value="6_19_2025_9_30 PM_33_403\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0043">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45827.8989653819"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{9EDB82BB-DBAA-45E8-A5B1-FCE347EBC377}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [ThemFileThieu_NXB\Test1]"/>
+				<Prp name="relpath" type="S" value="6_19_2025_9_34 PM_30_609\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0044">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45827.9043320833"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{EA0771B9-FC93-4619-BC13-8514DDB80B4F}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [Sua_DG\Test1]"/>
+				<Prp name="relpath" type="S" value="6_19_2025_9_42 PM_14_292\Description.tcLog"/>
+				<Prp name="status" type="I" value="2"/>
+			</Node>
+			<Node name="log idx=0045">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45827.9060406482"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{A77043EA-D249-4D99-9940-8EE694E05D10}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [Sua_NXB\Test1]"/>
+				<Prp name="relpath" type="S" value="6_19_2025_9_44 PM_41_912\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0046">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45827.909666713"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{0A4A2488-12A3-4192-9D33-5BF87E2FAB34}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [TKiem_DG\Test1]"/>
+				<Prp name="relpath" type="S" value="6_19_2025_9_49 PM_55_204\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0047">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45827.9742673727"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{5CEB4894-5C23-42B3-A40F-BD58B087E7BF}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [ThemTrung_Sach\Test1]"/>
+				<Prp name="relpath" type="S" value="6_19_2025_11_22 PM_56_701\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0048">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45827.976256331"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{594E1665-9652-46A9-BAEE-B512AE566BB0}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [ThemThieu_Sach\Test1]"/>
+				<Prp name="relpath" type="S" value="6_19_2025_11_25 PM_48_547\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0049">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45827.9818666667"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{8F85E198-871A-4ECA-888C-0B4A51D806E9}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [ThemFileThieu_TG\Test1]"/>
+				<Prp name="relpath" type="S" value="6_19_2025_11_33 PM_53_280\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0050">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45827.9848056134"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{73373880-6FF3-4D5D-8B49-8F4102CC6239}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [SuaThieu_Sach\Test1]"/>
+				<Prp name="relpath" type="S" value="6_19_2025_11_38 PM_07_205\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0051">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45827.9859378935"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{C9430145-3831-474D-B039-9716D776550B}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [Xoa_Sach\Test1]"/>
+				<Prp name="relpath" type="S" value="6_19_2025_11_39 PM_45_34\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0052">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45827.9870334606"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{BC747471-7FE3-4BB9-820F-41CAEB355A46}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [TKiem_Sach\Test1]"/>
+				<Prp name="relpath" type="S" value="6_19_2025_11_41 PM_19_691\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0053">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45827.9879104282"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{C6153E42-41FE-4DA4-93F6-82C4D392776B}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [TKiem_Sach\Test2]"/>
+				<Prp name="relpath" type="S" value="6_19_2025_11_42 PM_35_461\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0054">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45827.9914357639"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{6B78273A-6158-47A5-9BB3-A2B10046C33D}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [Them_TG\Test2]"/>
+				<Prp name="relpath" type="S" value="6_19_2025_11_47 PM_40_50\Description.tcLog"/>
+				<Prp name="status" type="I" value="2"/>
+			</Node>
+			<Node name="log idx=0055">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45827.9928292593"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{88275D8C-3240-4523-953C-83D179F5DD34}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [Them_TG\Test3]"/>
+				<Prp name="relpath" type="S" value="6_19_2025_11_49 PM_40_448\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0056">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45827.9950241088"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{2F6551B6-E132-42EE-BA4A-888BE40C9057}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [ThemTrung_TG\Test1]"/>
+				<Prp name="relpath" type="S" value="6_19_2025_11_52 PM_50_83\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0057">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45827.9961718287"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{1A9A645C-584E-45A3-A498-1244DA6A4872}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [ThemTrung_TG\Test2]"/>
+				<Prp name="relpath" type="S" value="6_19_2025_11_54 PM_29_246\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0058">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45827.9977182176"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{B43A3C0F-8AF6-4CA7-B95A-32833629EEC7}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [Sua_TG\Test2]"/>
+				<Prp name="relpath" type="S" value="6_19_2025_11_56 PM_42_854\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0059">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45827.9987949421"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{E3EBE018-6982-47B5-A766-8AF364249B71}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [TKiem_TG\Test1]"/>
+				<Prp name="relpath" type="S" value="6_19_2025_11_58 PM_15_883\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0060">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45827.9999447801"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{3FB9C5FE-7ACD-425C-9331-CF5FB08C61C0}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [TKiem_TG\Test2]"/>
+				<Prp name="relpath" type="S" value="6_19_2025_11_59 PM_55_229\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0061">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45828.0009369444"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{C36962AE-FAA5-4196-9DDC-652F7D8868CE}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [Them_NXB\Test2]"/>
+				<Prp name="relpath" type="S" value="6_20_2025_12_01 AM_20_952\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0062">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45828.0096209722"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{50862A08-3CA4-404D-9178-ADF58BCA78BC}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [ThemFile_TG\Test2]"/>
+				<Prp name="relpath" type="S" value="6_20_2025_12_13 AM_51_252\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0063">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45828.0102765046"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{FF681F74-2B90-46E2-B0A2-A31B332BE8DE}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [ThemFile_TG\Test3]"/>
+				<Prp name="relpath" type="S" value="6_20_2025_12_14 AM_47_890\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0064">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45828.0111504861"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{B4B27058-D87A-44FA-A268-66B41A21C23D}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [Them_TLoai\Test2]"/>
+				<Prp name="relpath" type="S" value="6_20_2025_12_16 AM_03_402\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0065">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45828.012370706"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{FBA00638-9833-40FE-BF90-1404BE07DFED}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [ThemTrung_TLoai\Test1]"/>
+				<Prp name="relpath" type="S" value="6_20_2025_12_17 AM_48_829\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0066">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45828.0132675"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{7EDFA974-751B-476F-B9CB-B874B4DF5755}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [ThemTrung_TLoai\Test2]"/>
+				<Prp name="relpath" type="S" value="6_20_2025_12_19 AM_06_312\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0067">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45828.0149602315"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{AD63233B-5078-4EA7-8A0E-B17D38A92C4C}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [Sua_TLoai\Test2]"/>
+				<Prp name="relpath" type="S" value="6_20_2025_12_21 AM_32_564\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0068">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45828.0157853009"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{DA99EBC8-B5D3-4F9C-A968-660DB9C93E34}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [TKiem_TLoai\Test1]"/>
+				<Prp name="relpath" type="S" value="6_20_2025_12_22 AM_43_850\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0069">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45828.0164652199"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{D850A792-2234-4F3D-A099-43999F36422A}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [TKiem_TLoai\Test2]"/>
+				<Prp name="relpath" type="S" value="6_20_2025_12_23 AM_42_595\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0070">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45828.0182214699"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{47640A10-BB92-482E-986E-E1F3311A3D89}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [ThemTrung_NXB\Test2]"/>
+				<Prp name="relpath" type="S" value="6_20_2025_12_26 AM_14_335\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0071">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45828.6415339236"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{E79E69DA-B9E6-4E07-A85F-72C9A2AF8EC3}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [Sua_DG\Test1]"/>
+				<Prp name="relpath" type="S" value="6_20_2025_3_23 PM_48_532\Description.tcLog"/>
+				<Prp name="status" type="I" value="2"/>
+			</Node>
+			<Node name="log idx=0072">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45828.6437744676"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{846D7245-A32E-454E-A041-EDF04D3D8FE1}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [Them_Sach\Test1]"/>
+				<Prp name="relpath" type="S" value="6_20_2025_3_27 PM_02_114\Description.tcLog"/>
+				<Prp name="status" type="I" value="2"/>
+			</Node>
+			<Node name="log idx=0073">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45830.993004375"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{B3EFAE94-9BAF-48C0-AF4E-AF235D7654E9}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [DangNhap\Test1]"/>
+				<Prp name="relpath" type="S" value="6_22_2025_11_49 PM_55_578\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0074">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45830.995160625"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{9D0DD142-793F-4C02-95DB-2C835A835716}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [DangNhap\Test1]"/>
+				<Prp name="relpath" type="S" value="6_22_2025_11_53 PM_01_878\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0075">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45830.9961168403"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{3C6659E8-EB76-4E0C-B214-F2D1374C8A71}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [DangNhap\Test2]"/>
+				<Prp name="relpath" type="S" value="6_22_2025_11_54 PM_24_495\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0076">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45830.9977630787"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{DCF8211A-5F28-498F-8995-FA54283A5635}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [DangNhap\Test3]"/>
+				<Prp name="relpath" type="S" value="6_22_2025_11_56 PM_46_730\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0077">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45830.9980283449"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{4C5D6809-79CE-48C2-8EC3-4B81B408AA2B}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [DangNhap\Test2]"/>
+				<Prp name="relpath" type="S" value="6_22_2025_11_57 PM_09_649\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0078">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45830.9989913773"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{C702019E-9B27-4AD8-A911-9984CB9D91D5}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [DangNhap\Test3]"/>
+				<Prp name="relpath" type="S" value="6_22_2025_11_58 PM_32_855\Description.tcLog"/>
+				<Prp name="status" type="I" value="2"/>
+			</Node>
+			<Node name="log idx=0079">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45830.9994658565"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{4E7A54E8-1FC6-494C-B751-46353890CF9C}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [DangNhap\Test3]"/>
+				<Prp name="relpath" type="S" value="6_22_2025_11_59 PM_13_850\Description.tcLog"/>
+				<Prp name="status" type="I" value="2"/>
+			</Node>
+			<Node name="log idx=0080">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45830.9996723032"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{41605C4E-783D-4396-999F-996C0025269B}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [DangNhap\Test3]"/>
+				<Prp name="relpath" type="S" value="6_22_2025_11_59 PM_31_687\Description.tcLog"/>
+				<Prp name="status" type="I" value="2"/>
+			</Node>
+			<Node name="log idx=0081">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45831.0007254514"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{B9D76EA6-02F3-461B-8890-A83B8803B600}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [DangNhap\Test3]"/>
+				<Prp name="relpath" type="S" value="6_23_2025_12_01 AM_02_679\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0082">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45831.0048579861"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{9D0DEEB3-FCEF-4CA2-AA14-9119C9F5121C}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [DangNhap\Test5]"/>
+				<Prp name="relpath" type="S" value="6_23_2025_12_06 AM_59_730\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0083">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45831.006163912"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{0BC8582E-661D-4B31-AB2C-4846C96E9774}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [DangNhap\Test1]"/>
+				<Prp name="relpath" type="S" value="6_23_2025_12_08 AM_52_562\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0084">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45831.0065434954"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{F9338145-4DC2-434E-B3D2-12E2D26691B1}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [DangNhap\Test1]"/>
+				<Prp name="relpath" type="S" value="6_23_2025_12_09 AM_25_358\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0085">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45831.0087211458"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{B8035385-0688-4FD4-BC4A-5B6ABD190281}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [DangNhap\Test4]"/>
+				<Prp name="relpath" type="S" value="6_23_2025_12_12 AM_33_507\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0086">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45831.0090369213"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{3CCCDEA3-61EC-4579-821E-2867A7BE33DB}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [DangNhap\Test2]"/>
+				<Prp name="relpath" type="S" value="6_23_2025_12_13 AM_00_790\Description.tcLog"/>
+				<Prp name="status" type="I" value="2"/>
+			</Node>
+			<Node name="log idx=0087">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45831.0103451852"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{9267B524-A7A0-4C36-8431-4FDC7D56A028}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [DangNhap\Test3]"/>
+				<Prp name="relpath" type="S" value="6_23_2025_12_14 AM_53_824\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0088">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45831.0127247917"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{B7D54D0A-8FE0-45AD-BECB-5AA0A8A86F3D}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [DangNhap\Test4]"/>
+				<Prp name="relpath" type="S" value="6_23_2025_12_18 AM_19_422\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0089">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45831.0136098495"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{63DE75A0-4D43-4976-A2F1-90D180DDD444}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [DangNhap\Test5]"/>
+				<Prp name="relpath" type="S" value="6_23_2025_12_19 AM_35_891\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0090">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45831.015078206"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{A4193E56-85B6-4E01-A460-40C4C65FB885}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [DangNhap\Test6]"/>
+				<Prp name="relpath" type="S" value="6_23_2025_12_21 AM_42_757\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0091">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45831.0174179051"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{B3961DC6-2475-4AF1-A4D2-7C6B1893325D}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [DangNhap\Test7]"/>
+				<Prp name="relpath" type="S" value="6_23_2025_12_25 AM_04_907\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0092">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45831.0194386806"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{705F94F6-9CA9-4E2A-9A9F-9A12839EAC13}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [DangNhap\Test8]"/>
+				<Prp name="relpath" type="S" value="6_23_2025_12_27 AM_59_502\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0093">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45831.021751713"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{4297DB20-2764-4287-BDB3-0C02FF1F85B7}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [DangNhap\Test9]"/>
+				<Prp name="relpath" type="S" value="6_23_2025_12_31 AM_19_348\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0094">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45831.0256500116"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{87A78BF5-76DB-4485-8AC4-82ACAEF49465}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [DangNhap\Test10]"/>
+				<Prp name="relpath" type="S" value="6_23_2025_12_36 AM_56_161\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0095">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45831.0280341898"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{D77F41EB-8C83-4210-B4B4-49CFDBEF256F}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [DangNhap\Test11]"/>
+				<Prp name="relpath" type="S" value="6_23_2025_12_40 AM_22_154\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0096">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45831.031092338"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{5BA4BB29-3994-4064-B52B-B9FE96EEF4D8}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [DangNhap\Test11]"/>
+				<Prp name="relpath" type="S" value="6_23_2025_12_44 AM_46_378\Description.tcLog"/>
+				<Prp name="status" type="I" value="2"/>
+			</Node>
+			<Node name="log idx=0097">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45831.0312524537"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{84252879-26C9-4523-A63E-2D89BD9EEACE}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [DangNhap\Test4]"/>
+				<Prp name="relpath" type="S" value="6_23_2025_12_45 AM_00_212\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0098">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45831.0313900463"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{5FA63163-E1F6-48D3-B0AE-7D1DFFFCA6B4}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [DangNhap\Test4]"/>
+				<Prp name="relpath" type="S" value="6_23_2025_12_45 AM_12_100\Description.tcLog"/>
+				<Prp name="status" type="I" value="2"/>
+			</Node>
+			<Node name="log idx=0099">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45831.0315898032"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{05CE0FA6-9800-4AFB-A368-73168FA298D1}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [DangNhap\Test4]"/>
+				<Prp name="relpath" type="S" value="6_23_2025_12_45 AM_29_359\Description.tcLog"/>
+				<Prp name="status" type="I" value="0"/>
+			</Node>
+			<Node name="log idx=0100">
+				<Prp name="caption" type="S" value=""/>
+				<Prp name="datetime" type="D" value="45831.0322967824"/>
+				<Prp name="description" type="S" value=""/>
+				<Prp name="key" type="S" value="{2C753638-9A65-4C5D-998E-3EA7347DAC21}"/>
+				<Prp name="nameofroot" type="S" value="Script Test Log [DangNhap\Test5]"/>
+				<Prp name="relpath" type="S" value="6_23_2025_12_46 AM_30_442\Description.tcLog"/>
+				<Prp name="status" type="I" value="2"/>
+			</Node>
+		</Node>
+		<Prp name="signature" type="S" value="{681DCC69-A39F-4C4D-8E7D-B2D9362FAF4F}"/>
+		<Prp name="version" type="S" value="11.0"/>
+	</Node>
+</Nodes>

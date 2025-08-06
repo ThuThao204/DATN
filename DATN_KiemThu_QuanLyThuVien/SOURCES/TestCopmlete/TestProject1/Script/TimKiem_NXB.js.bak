@@ -1,0 +1,9 @@
+﻿function Test1()
+{
+  Browsers.Item(btEdge).Navigate("http://localhost:3000/QuanLyNhaXuatBan/1");
+  let browser = Aliases.msedge;
+  browser.BrowserWindow.Maximize();
+  let textbox = browser.pageQuaNLyThViN.sectionQuNLNhXuTBN.textbox;
+  textbox.Click();
+  textbox.SetText("th");
+}

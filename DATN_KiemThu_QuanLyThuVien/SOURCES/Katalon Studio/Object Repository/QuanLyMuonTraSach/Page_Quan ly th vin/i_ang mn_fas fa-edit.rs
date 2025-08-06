@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>i_ang mn_fas fa-edit</name>
+   <tag></tag>
+   <elementGuidId>554b6593-643c-4a6c-a88d-680e51621ce6</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='root']/div/div/div[2]/section/div/div/table/tbody/tr[2]/td[8]/div/a[2]/i</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=row[name=&quot;675 kon9u7pty94hrjpbjb2yipfc 2122110379 2025-06-11 2025-06-27 Đang mượn    &quot;i] >> internal:attr=[title=&quot;Sửa&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>i</value>
+      <webElementGuid>7b98227e-339c-44c8-bc3f-adf7ef806afa</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>fas fa-edit</value>
+      <webElementGuid>ec02babe-934f-4718-a36c-2279d861bc6b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;root&quot;)/div[1]/div[@class=&quot;wrapper&quot;]/div[@class=&quot;content-wrapper&quot;]/section[@class=&quot;content&quot;]/div[@class=&quot;container mt-4&quot;]/div[@class=&quot;card shadow-sm&quot;]/table[@class=&quot;table table-hover table-bordered&quot;]/tbody[1]/tr[@class=&quot;text-center align-middle&quot;]/td[8]/div[@class=&quot;d-flex justify-content-center&quot;]/a[@class=&quot;btn btn-warning btn-sm me-2&quot;]/i[@class=&quot;fas fa-edit&quot;]</value>
+      <webElementGuid>a39ae545-96f1-4f74-8f5c-4cae3d614778</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='root']/div/div/div[2]/section/div/div/table/tbody/tr[2]/td[8]/div/a[2]/i</value>
+      <webElementGuid>f0ac99a2-6882-494c-8e83-9f607e860bb2</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//tr[2]/td[8]/div/a[2]/i</value>
+      <webElementGuid>b8c9f438-60ba-4a0b-a9c2-d95e5ff0a1c0</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
